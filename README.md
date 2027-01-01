@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=28&duration=3500&color=FFB7C5&center=true&vCenter=true&width=900&lines=Jerenze+Levi;Computer+Science+Student;The+Analyst:+Hyposelenia;I'll+become+the+Greatest+Inventor;Still+Learning;Hi+Sarah+Giamat<3;My+heart+is,+and+always+will+be,+yours." />
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=28&duration=3500&color=FFB7C5&center=true&vCenter=true&width=900&lines=Jerenze+Levi;Computer+Science+Student;The+Analyst:+Hyposelenia;I'll+become+the+Greatest+Inventor;Still+Learning" />
 </p>
 
 ---
